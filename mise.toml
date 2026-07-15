@@ -1,0 +1,7 @@
+[settings]
+dotfiles.root = "~/.dotfiles"
+
+[dotfiles]
+"~/.dotfiles" = "src/dotfiles"
+"~/.bash_profile" = "src/dotfiles/modules/bash/.bash_profile"
+"~/.config/mise/config.toml" = "src/dotfiles/modules/mise/config.toml"
